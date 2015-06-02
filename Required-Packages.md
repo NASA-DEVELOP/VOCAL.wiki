@@ -2,17 +2,18 @@
 
 ***
 
-* \*[anaconda](http://continuum.io/downloads) 
+* [anaconda](http://continuum.io/downloads) 
 * [numpy](http://www.numpy.org/) _via_ `conda`
 * `[pillow](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pil)
 * [basemap](https://code.google.com/p/pythonxy/wiki/AdditionalPlugins) 
 * [ccplot](http://ccplot.org/download/)
 * \*[eclipse](https://www.eclipse.org/downloads/)
 
-\* _optional_ but **highly** recommended
+\* _Optional_ but recommended
 
-\` the preinstalled version of pillow must first be removed with `conda remove pillow` . then install 
-If using anaconda, ensure all packages are installed in `anaconda/Lib/site-packages/....`
+\` If using anaconda, the preinstalled version of pillow must first be removed with `conda remove pillow` . then install the provided pillow
+
+Ensure all packages are installed in `anaconda/Lib/site-packages/....`
 
 ### Linux
 
