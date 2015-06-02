@@ -1,3 +1,5 @@
+**note** this is simply a dependency list. For installation instructions on how to obtain these packages see the install page.
+
 ### Windows x86
 
 ***
