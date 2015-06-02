@@ -1,5 +1,0 @@
-* Install
-* Start
-* FAQ
-
-### Skills
