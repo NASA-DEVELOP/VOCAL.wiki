@@ -9,7 +9,7 @@
 * [ccplot](http://ccplot.org/download/)
 * \*[eclipse](https://www.eclipse.org/downloads/)
 
-\* _ptional_ but **highly** recommended
+\* _optional_ but **highly** recommended
 
 \` the preinstalled version of pillow must first be removed with `conda remove pillow` . then install 
 If using anaconda, ensure all packages are installed in `anaconda/Lib/site-packages/....`
