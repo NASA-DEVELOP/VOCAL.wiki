@@ -1,7 +1,10 @@
 =begin text
 
-this is a format
-        format
+ ---------------
+  |     foo     |
+  |     bar     |
+  ---------------
+^^^^ Figure 1. ^^^^
 
 =end text
 
