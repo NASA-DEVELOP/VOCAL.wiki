@@ -1,3 +1,7 @@
+> How do I actually run this project?
+
+* The main is included in `CALIPSO_Visualization.py`, once you've followed the installation instructions run it through either eclipse or `python CALIPSO_Visualization.py`
+
 > I'm receiving the error `ImportError: cannot import name _imagingtk` when running the project.
 
 * First, ensure you do not have `PIL` installed alongside `Pillow`. These two packages can **not** coexist and will likely cause issues if you have both installed.
