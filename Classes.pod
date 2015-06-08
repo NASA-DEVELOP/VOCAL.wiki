@@ -1,6 +1,6 @@
 =begin text
 
-    this is a format
+this is a format
         format
 
 =end text
