@@ -1,13 +1,3 @@
-=begin text
-
- ---------------
-  |     foo     |
-  |     bar     |
-  ---------------
-^^^^ Figure 1. ^^^^
-
-=end text
-
 ##### class Calipso(object)
 
 ##### class ToolTip(object)
