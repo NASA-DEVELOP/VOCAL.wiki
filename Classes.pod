@@ -1,8 +1,9 @@
+=begin text
 
-.Optional Title
-\tThis is my paragraph. Boom
+    this is a format
+        format
 
-
+=end text
 
 ##### class Calipso(object)
 
