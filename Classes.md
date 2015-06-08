@@ -1,8 +1,8 @@
 ##### class Calipso(object)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This will appear with six space characters in front of it
+&ensp;&ensp;&ensp;&ensp;Inherits : *object*
 
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;Also this
+&ensp;&ensp;&ensp;&ensp;Description : The Calipso class serves as the main entry and exit point of the application. Calipso is in charge of setting up the window
 
 ##### class ToolTip(object)
 
