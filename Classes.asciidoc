@@ -1,8 +1,11 @@
+
+////
+comment
+////
+
+
+
 ##### class Calipso(object)
-
-.Optional Title
-
-paragraph
 
 ##### class ToolTip(object)
 
